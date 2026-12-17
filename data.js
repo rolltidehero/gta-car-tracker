@@ -6,11 +6,11 @@
 
   var DATA = {
     "meta": {
-      "asOf": "December 16, 2026",
+      "asOf": "December 17, 2026",
       "platformsLive": "PS5, Xbox Series X|S",
       "platformsNote": "No PC version, no online mode",
       "repo": "rolltidehero/gta-car-tracker",
-      "asOfAt": "2026-12-16T15:17:01.211Z"
+      "asOfAt": "2026-12-17T08:59:03.623Z"
     },
     "sources": {
       "forbes": {
